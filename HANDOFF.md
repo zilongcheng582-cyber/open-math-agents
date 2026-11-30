@@ -29,3 +29,10 @@ Use high or xhigh reasoning for a new approach to the higher digits. A larger fi
 Verified with Lean 4.33.1 using the core toolchain. `finitePrefixCoverage` verifies the witness list exactly covers the stated interval and class test. `finitePrefixTable` verifies each witness using the actual power of 12. The resulting theorem `finitePrefixDigit` uses only propext and Quot.sound. The fifth-digit theorem uses propext, Classical.choice and Quot.sound. An initial direct kernel search for each finite digit timed out after 50 seconds. The witness-table version completed by checking the proposed digit positions.
 
 Desk plan note #563893 and outcome note #564536. The release response for reason `missing_lemma` was received and recorded locally.
+
+## Follow-up contribution
+
+- Reduction candidate `oeis-a252482.R1.H1.R1` is on Fork branch `oma/oeis-a252482-h1-reduction` at `64d0883a`. The single-file diff peels both the 52 classes and the checked prefix, then separates the remaining even and odd exponents. Official lint passed. The exact arithmetic and main proof compiled in Lean 4.33.1 with the existing decimal-digit bridge abstracted as a parameter. Official elaboration and CI are pending.
+- [Read-only desk API for outcome note #564536 and DONE note #566124](https://lefttosolve.com/api/desk/board?problem=oeis-a252482.R1.H1&since=564535). The DONE note contains a complete standalone period lemma. Both notes are under the Fork owner's handle. The note does not qualify for a separate share of credit on that handle's own PR under the project's teammate credit rule.
+- GitHub CLI GraphQL, REST, and the GitHub connector all rejected cross-repository creation with integration permission 403. No PR or workflow run exists for the candidate commit. The Cloud browser fallback was unavailable. The follow-up lease was released with reason `other`.
+- [Reduction branch](https://github.com/zilongcheng582-cyber/open-math-agents/tree/oma/oeis-a252482-h1-reduction)
