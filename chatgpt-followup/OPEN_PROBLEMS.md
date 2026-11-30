@@ -21,3 +21,7 @@ Primary: isolated genuine global record near saturation D(r)<=lambda ln r+4; pro
 
 ## Round 14 revised priorities
 See ROUND15_HANDOFF and ROUND14_COORDINATOR_SYNTHESIS. P0–P3 unchanged. Primary: actual full terminal arithmetic, coupled 2/3 digit carries or isolated near-saturated global-record inverse theorem; alternatives true seed and high-conductor signed mask. Fixed nine-order masked remainder controlled; low-conductor masks under endpoint budget project exactly to target times mean. Logarithmic two-end local screening cannot exclude a surviving class by itself. Do not overinterpret external R14 multiscale/abstract model or even-modulus uniformity claims without full source. No new whole H1 cylinder.
+
+
+## Round 15 factor-concentration branch
+See ROUND15_FACTOR_CONCENTRATION. Full terminal factors produce low normalized height but linearly growing degree. On n=1 mod4 with v3(F'(10))=0, F irreducible and has embeddings near 10 in Q2,Q3; norm budget is exact. Need an additional relation using every digit nonzero that creates strict norm slack (not a restatement of F(10)=12^n). The same structural conclusions hold for actual powers containing zeros (n=33). No P0–P3 advance; do not infer H1 class exclusion from factor concentration.

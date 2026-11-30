@@ -73,3 +73,13 @@ No edge from COMP, BUFFER, entropy or rank alone to TERM.
 | H1-LOGENDS | growing logarithmic prefix/suffix simultaneous count lower bound | ordinary proof using Matveev, TREE-U-V | scoped local-sieve obstruction, no full cylinder result |
 | JOINT-CARRY | explicit q_j and binomial C_j system, full terminal constraint | exact algebra, contradiction OPEN | next independent attack |
 | R14-SOURCE | multiscale dichotomy, abstract countermodel, single-prime L1, mask duality, partial joint valuation, H1 layer audit | source summary only, original proofs/code not obtained | audit definitions and quantifiers before reliance |
+
+
+## Round 15 additions
+| ID | Asset | State | Use |
+|---|---|---|---|
+| POLY-HEIGHT | two-sided factor evaluation and Mahler height bound | ordinary proof, audit pending | full terminal factors, works with zeros |
+| POLY-CONCENTRATION | Hasse derivative prime allocation, dual-root and O(log n) degree complement when derivatives bounded | ordinary proof, audit pending | actual low-height/high-degree inverse relation, not contradiction |
+| POLY-CARRY | O(log n) degree complement after selecting 2/3 carriers | ordinary proof, audit pending | exact full valuation, no independent-count assumption |
+| POLY-H1 | 390/403 classes s2<=3, degree >half for n>=100 | exact small certificate executed / ordinary proof | structural restriction only, no class excluded |
+| POLY-ODD | n=1 mod4 and s3=0 implies irreducible; s3=1 dichotomy | ordinary proof, audit pending | n=33 with zero shows no digit exclusion alone |

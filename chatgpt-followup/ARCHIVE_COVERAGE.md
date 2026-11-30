@@ -11,3 +11,7 @@ Added coordinator synthesis of Astra Round12 and later user-pasted record/seed r
 
 ## Round 14 archive delta
 Added ROUND14_EXTERNAL_SUMMARY (source-derived synthesis, not raw report), ROUND14_COORDINATOR_SYNTHESIS (audit corrections/new ordinary derivations), ROUND15_HANDOFF (comprehensive new-chat workflow/asset map). The reported E-drive ROUND14_INDEPENDENT_SYNTHESIS.md and verify_round14_sol.py were not accessible or copied; no rerun of external scan or script. No new numerical proof certificate in this update. Previous files preserved, indices appended only; no official submission/PR.
+
+
+## Round 15 coordinator
+ROUND15_FACTOR_CONCENTRATION.md and verify_round15_factor.js record independent ordinary derivations and a small integer certificate (same JS function executed in coordinator tool). No new raw external transcript or large scan. R14 original local files remain unavailable. Baseline 3435545d272168ff9630ea403cc614a206c3aca9.

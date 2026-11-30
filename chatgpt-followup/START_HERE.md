@@ -23,3 +23,7 @@ Read [ROUND13_SYNTHESIS.md](ROUND13_SYNTHESIS.md), [ROUND14_ATTACK_PROMPT.md](RO
 
 ## Latest Round 14 / new-chat handoff
 Read [ROUND15_HANDOFF.md](ROUND15_HANDOFF.md), [ROUND14_COORDINATOR_SYNTHESIS.md](ROUND14_COORDINATOR_SYNTHESIS.md), [ROUND14_EXTERNAL_SUMMARY.md](ROUND14_EXTERNAL_SUMMARY.md) first. Round 14 external report is pasted summary, not full local originals. Coordinator adds fixed nine-order arbitrary-mask remainder, exact endpoint low-conductor projection, logarithmically growing H1 double-end compatibility, and exact joint-carry attack setup. Review record-model/individual-prime cautions. P0–P3 OPEN; count rho=.91292 pending external analytic audit.
+
+
+## Round 15 / polynomial-factor inverse attack
+Read [ROUND15_FACTOR_CONCENTRATION.md](ROUND15_FACTOR_CONCENTRATION.md) and [verify_round15_factor.js](verify_round15_factor.js). Full-terminal prime allocation, low normalized-height/high-degree roots, and 390/403 H1 derivative class certificate. No new H1 exclusion; P0–P3 OPEN. Strong inverse structure also occurs for powers containing zero, so additional digit-specific strict norm slack remains OPEN.
