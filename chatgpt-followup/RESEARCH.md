@@ -2,7 +2,11 @@
 
 Status: **research artifact, not a formal proof submission**. No upstream PR should include these Markdown/Python/JSON files. The existing single-file reduction candidate is unchanged.
 
-## External exploration round 1 — current strongest result
+## Latest research status and handoff
+
+See [ROUND1_SUPPLEMENT.md](ROUND1_SUPPLEMENT.md) for the current candidate bound E(X)=O(X^0.91337), two-sided residue growth bounds, and limsup zero-free suffix coefficient >=1.32349; see [verify_round1_supplement.py](verify_round1_supplement.py) for certificate code. [PRIOR_ART_AND_HANDOFF.md](PRIOR_ART_AND_HANDOFF.md) records the preliminary Exa literature screen, related Left to Solve targets and separate research tracks. No confirmed novelty, no Lean verification or official PR for these results. Exploration continues before formalization.
+
+## External exploration round 1 — initial analytic result
 
 See [ROUND1_SYNTHESIS.md](ROUND1_SYNTHESIS.md) and [verify_round1.py](verify_round1.py). The midpoint Postnikov / multiplicative-character argument, with independently reconstructed exact certificates, gives the ordinary mathematical bound E(X)=O(X^0.91363); an elementary transfer bound gives O(X^0.92880). Both remain unformalized and novelty-unreviewed. Earlier full-period estimates are historical. Continue mathematical exploration before Lean.
 
