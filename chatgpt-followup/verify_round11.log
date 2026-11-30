@@ -1,0 +1,6 @@
+Executed equivalent JS in coordinator tool 2026-11-30, not Node CLI.
+r=2 C=1456 witness=(27,3) R=8.19 maxratio=8.182113821138211 rho=.8942924883367184
+r=3 C=1033 witness=(31,95) R=7.41 maxratio=7.400898652021967 rho=.8495428562153658
+r=4 C=708 witness=(25,1679) R=6.70 maxratio=6.699144486692015 rho=.8024235133322635
+r=5 C=533 witness=(19,9695) R=6.10 maxratio=6.066678436911488 rho=.7676002672114676
+All four integer certificates passed. J=9 exponent -.10896754742492987, J=8 +.03487348880096053, middle -.4810644012709462. No large scan.
