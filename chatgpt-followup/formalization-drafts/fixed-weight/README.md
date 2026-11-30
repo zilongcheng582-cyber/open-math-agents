@@ -1,0 +1,3 @@
+# R2.H1 fixed-weight proof candidate
+Parent #158859 is open, not merged. No child PR yet.
+FixedWeight.lean contains a full proof attempt with no admitted lemmas. It is NOT compiled. Mathlib APIs were inspected on master, not the pinned version; tactic/elaboration errors may remain. The source theorem is ROUND2_SPARSE_EXPONENTS.md. The proof uses an explicit fifth-power lift, stable CRT witnesses and a recursive finite bound. It does not certify weight <=2 exact classification or the other structured families. After parent merges, check exact submission header, compile in official pinned environment, audit axioms, repair errors, then file one-file proof. Do not submit this research directory.
