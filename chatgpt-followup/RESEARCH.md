@@ -4,6 +4,8 @@ Status: **research artifact, not a formal proof submission**. No upstream PR sho
 
 ## Latest research status and handoff
 
+Round 2 verifies a deterministic digit-gap obstruction and effective finiteness for each fixed base-5 nonzero-digit count of floor(n/4). The exact t=2 certificate returns the 11 known zero-free exponents (3512 nodes). See [ROUND2_SPARSE_EXPONENTS.md](ROUND2_SPARSE_EXPONENTS.md), [verify_round2_sparse.py](verify_round2_sparse.py), and [ROUND2_EXTERNAL_PROMPT.md](ROUND2_EXTERNAL_PROMPT.md). No full H1 proof, uniform cutoff, or additional entire residue class elimination is claimed. Ordinary proof only; novelty and Lean verification outstanding.
+
 See [ROUND1_SUPPLEMENT.md](ROUND1_SUPPLEMENT.md) for the current candidate bound E(X)=O(X^0.91337), two-sided residue growth bounds, and limsup zero-free suffix coefficient >=1.32349; see [verify_round1_supplement.py](verify_round1_supplement.py) for certificate code. [PRIOR_ART_AND_HANDOFF.md](PRIOR_ART_AND_HANDOFF.md) records the preliminary Exa literature screen, related Left to Solve targets and separate research tracks. No confirmed novelty, no Lean verification or official PR for these results. Exploration continues before formalization.
 
 ## External exploration round 1 — initial analytic result
