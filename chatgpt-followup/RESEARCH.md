@@ -2,6 +2,10 @@
 
 Status: **research artifact, not a formal proof submission**. No upstream PR should include these Markdown/Python/JSON files. The existing single-file reduction candidate is unchanged.
 
+## Current update — Phase 2
+
+See [PHASE2_BINARY_COVERAGE.md](PHASE2_BINARY_COVERAGE.md) for the independent Gemini review, fixed prefix/suffix barrier, DP through b=18, and exact rational matrix certificate yielding E(X)=O(X^0.935505). Run [verify_phase2.py](verify_phase2.py) for reproducibility. The Phase 1 bound below is historical, not the current strongest bound. The owner has explicitly deferred Lean formalization until exploration is sufficiently mature. No official PR or CI is claimed.
+
 ## 1. Scope and provenance
 
 - Target: [OEIS A252482](https://oeis.org/A252482), the finiteness of exponents n with no zero in the ordinary decimal representation of 12^n.
