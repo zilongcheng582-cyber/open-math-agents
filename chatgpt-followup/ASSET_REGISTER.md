@@ -64,3 +64,12 @@ No edge from COMP, BUFFER, entropy or rank alone to TERM.
 | FURST-HIT | bounded-gap repeated windows force finite rational center | source ordinary proof, external theorem | no isolated hit exclusion |
 | MATVEEV-HIT | near-leading window O((D+1)log n) threshold, computable topology parameters | coordinator ordinary proof, algorithm not executed | no global cutoff |
 | SCALE-COVER | true bad-scale union of O(Y^rho) intervals under uniform prefilter | elementary proof | covering-length bound OPEN |
+
+## Round 14 additions
+| ID | Asset | State | Use |
+|---|---|---|---|
+| MASK-J9 | arbitrary bounded-mask remainder O((243/256)^n) | elementary ordinary proof, external audit pending | only remainder; retained terms open |
+| MASK-LOW | exact low-conductor endpoint projection | ordinary proof | isolate mean-zero high component; no high bound |
+| H1-LOGENDS | growing logarithmic prefix/suffix simultaneous count lower bound | ordinary proof using Matveev, TREE-U-V | scoped local-sieve obstruction, no full cylinder result |
+| JOINT-CARRY | explicit q_j and binomial C_j system, full terminal constraint | exact algebra, contradiction OPEN | next independent attack |
+| R14-SOURCE | multiscale dichotomy, abstract countermodel, single-prime L1, mask duality, partial joint valuation, H1 layer audit | source summary only, original proofs/code not obtained | audit definitions and quantifiers before reliance |

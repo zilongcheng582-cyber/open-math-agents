@@ -20,3 +20,6 @@ Read [ROUND10_LITERATURE_TRANSFER.md](ROUND10_LITERATURE_TRANSFER.md) and [ROUND
 
 ## Latest Round 13 / global record attack (2026-11-30)
 Read [ROUND13_SYNTHESIS.md](ROUND13_SYNTHESIS.md), [ROUND14_ATTACK_PROMPT.md](ROUND14_ATTACK_PROMPT.md), and [verify_round13.log](verify_round13.log) first. Astra R12 exact packet support and zero-order obstruction supersede higher Taylor effort. Refined translated interval/record count O(X^.91292) (ordinary proof, integer certificate rerun, external audit pending); tree exponent .934536 not .91337. New record localization, replay obstruction, Furstenberg bounded-gap rational center extraction, effective near-leading variant and scale cover. All P0–P3 remain open.
+
+## Latest Round 14 / new-chat handoff
+Read [ROUND15_HANDOFF.md](ROUND15_HANDOFF.md), [ROUND14_COORDINATOR_SYNTHESIS.md](ROUND14_COORDINATOR_SYNTHESIS.md), [ROUND14_EXTERNAL_SUMMARY.md](ROUND14_EXTERNAL_SUMMARY.md) first. Round 14 external report is pasted summary, not full local originals. Coordinator adds fixed nine-order arbitrary-mask remainder, exact endpoint low-conductor projection, logarithmically growing H1 double-end compatibility, and exact joint-carry attack setup. Review record-model/individual-prime cautions. P0–P3 OPEN; count rho=.91292 pending external analytic audit.

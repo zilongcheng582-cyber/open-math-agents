@@ -8,3 +8,6 @@ Added coordinator synthesis of literature transfer and true seed/carry route plu
 
 ## Round 13 archive delta
 Added coordinator synthesis of Astra Round12 and later user-pasted record/seed report; source Library ZIP link retained, raw original ZIP/verification programs and full conversation transcripts not copied. Added independently rerun JS certificate and output, plus targeted prompt. Source report last sentence truncated in paste; no claim of byte-complete raw archive or formal proof. No upstream PR.
+
+## Round 14 archive delta
+Added ROUND14_EXTERNAL_SUMMARY (source-derived synthesis, not raw report), ROUND14_COORDINATOR_SYNTHESIS (audit corrections/new ordinary derivations), ROUND15_HANDOFF (comprehensive new-chat workflow/asset map). The reported E-drive ROUND14_INDEPENDENT_SYNTHESIS.md and verify_round14_sol.py were not accessible or copied; no rerun of external scan or script. No new numerical proof certificate in this update. Previous files preserved, indices appended only; no official submission/PR.
