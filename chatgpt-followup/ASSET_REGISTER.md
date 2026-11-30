@@ -42,3 +42,12 @@ Bridge dependency graph (plain-text):
  MULTI + collision energy -> [missing log-scale bridge] -> TERM
  TREE + ordinary integer arithmetic -> [missing SEP] -> TERM
 No edge from COMP, BUFFER, entropy or rank alone to TERM.
+
+## Round 10 additions
+| ID | Asset | State | Source / dependency | Use |
+|---|---|---|---|---|
+| YU-COUNT | Carry-aware two-block discrete log Fourier bound, interval exponent rho=.9319496672 | CANDIDATE pending external audit of complete coordinator proof | ROUND10_LITERATURE_TRANSFER, C16, Han Yu arXiv:2611.35742 | record and deeper window candidate count; not uniform tree exponent |
+| REC | Near-critical record excess sufficient criterion | ACCEPTED derivation, target OPEN | ROUND10_BRIDGE_STATUS | delta<1-rho if YU-COUNT validated |
+| SEED-MOM | Fixed-order conditional seed moments and subexponential sparse rigidity | CANDIDATE, ineffective, audit pending | ROUND10_BRIDGE_STATUS | conditional average, not actual seed |
+| CARRY | True dyadic square lift, short carry family, exponential bad fraction | exact identity / CANDIDATE quantitative proof | ROUND10_BRIDGE_STATUS | actual carry exclusion OPEN |
+| R8R9 | external forward results | HISTORICAL summaries, full local proofs not obtained | ROUND10_BRIDGE_STATUS | signed Bulk, Postnikov energy; no official closure |
