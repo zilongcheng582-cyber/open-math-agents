@@ -51,3 +51,16 @@ No edge from COMP, BUFFER, entropy or rank alone to TERM.
 | SEED-MOM | Fixed-order conditional seed moments and subexponential sparse rigidity | CANDIDATE, ineffective, audit pending | ROUND10_BRIDGE_STATUS | conditional average, not actual seed |
 | CARRY | True dyadic square lift, short carry family, exponential bad fraction | exact identity / CANDIDATE quantitative proof | ROUND10_BRIDGE_STATUS | actual carry exclusion OPEN |
 | R8R9 | external forward results | HISTORICAL summaries, full local proofs not obtained | ROUND10_BRIDGE_STATUS | signed Bulk, Postnikov energy; no official closure |
+
+## Round 12/13 additions
+| ID | Asset | State | Use |
+|---|---|---|---|
+| PACKET-EXACT | full projection onto <=9 multiples, first-digit S0=c1 K | ordinary proof checked | higher Taylor order not sufficient; masked signed margin OPEN |
+| TREE-U-V | uniform dyadic slice bounds 4.499998^k to 4.500002^k up to constants | exact DP rerun | historical .91337 interval only |
+| SEP-COUNT | separated two-layer omissions, 4.094 rational operator bound, rho<.91292 | integer certificate rerun / ordinary analytic proof pending external audit | translated interval sieve and record counts |
+| REC-WEIGHT | weighted gap/jump sufficient condition | elementary proof, arithmetic premise OPEN | delta<.08708(1-p) |
+| REC-LOCAL | near-saturated global record localization | source ordinary proof | H=log X gives D=O(log X), excess >=c(log X)^.08701 (source) |
+| REPLAY | real local history can repeat with huge local jumps | source proof, example not rerun | need full global extremality |
+| FURST-HIT | bounded-gap repeated windows force finite rational center | source ordinary proof, external theorem | no isolated hit exclusion |
+| MATVEEV-HIT | near-leading window O((D+1)log n) threshold, computable topology parameters | coordinator ordinary proof, algorithm not executed | no global cutoff |
+| SCALE-COVER | true bad-scale union of O(Y^rho) intervals under uniform prefilter | elementary proof | covering-length bound OPEN |

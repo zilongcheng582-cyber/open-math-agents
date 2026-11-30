@@ -5,3 +5,6 @@ Raw source coverage is incomplete: sources/BATCH7_REPORT_B_EXTRACTED.txt is an e
 
 ## Round 10 archive delta
 Added coordinator synthesis of literature transfer and true seed/carry route plus exact DP verifier. Earlier inline Round 8/9 summaries and pasted backward Round 9 report inform this synthesis; full external local forward reports, scripts, logs, and raw chat transcripts are not archived here. No byte-identical completeness claim. Repository update is append-only to existing index/status files; no upstream PR or official acceptance.
+
+## Round 13 archive delta
+Added coordinator synthesis of Astra Round12 and later user-pasted record/seed report; source Library ZIP link retained, raw original ZIP/verification programs and full conversation transcripts not copied. Added independently rerun JS certificate and output, plus targeted prompt. Source report last sentence truncated in paste; no claim of byte-complete raw archive or formal proof. No upstream PR.

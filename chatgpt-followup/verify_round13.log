@@ -1,0 +1,54 @@
+Actual execution of verify() in coordinator JS tool, 2026-11-30. All integer assertions passed. Floating search only; final inequalities integer.
+{
+  "grid": 1000,
+  "piBracket": [
+    "314159265358979323680",
+    "314159265358979324052"
+  ],
+  "maxRatio": [
+    "384144247013402309458855691849389",
+    "93844573000000000000000000000000"
+  ],
+  "approxRatio": 4.093409290843088,
+  "minW": "90672067",
+  "maxW": "100000000",
+  "bound": 4.094,
+  "theta": 0.9129096825739758,
+  "strictRationalExponentCheck": true,
+  "dpMax": [
+    61396890,
+    13643749
+  ],
+  "dpMin": [
+    61396851,
+    13643749
+  ],
+  "rowCounts": [
+    [
+      5,
+      4,
+      5,
+      4
+    ],
+    [
+      4,
+      5,
+      4,
+      5,
+      4
+    ],
+    [
+      4,
+      5,
+      4,
+      5
+    ],
+    [
+      5,
+      4,
+      5,
+      4,
+      5
+    ]
+  ]
+}

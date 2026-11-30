@@ -17,3 +17,6 @@ Accept exact algebra and proofs with explicit dependencies as working lemmas. Pe
 
 ## Latest (Round 10, 2026-11-30)
 Read [ROUND10_LITERATURE_TRANSFER.md](ROUND10_LITERATURE_TRANSFER.md) and [ROUND10_BRIDGE_STATUS.md](ROUND10_BRIDGE_STATUS.md) before launching new work. Han Yu's 26 Nov paper motivates a carry-aware discrete Fourier interval count exponent .9319496672 (ordinary coordinator proof pending independent audit, improves conservative .9396699334; historical .91337 remains separate candidate). Forward Bulk / backward true seed and carry / macro Opus tasks remain parallel. No new H1 class or cutoff.
+
+## Latest Round 13 / global record attack (2026-11-30)
+Read [ROUND13_SYNTHESIS.md](ROUND13_SYNTHESIS.md), [ROUND14_ATTACK_PROMPT.md](ROUND14_ATTACK_PROMPT.md), and [verify_round13.log](verify_round13.log) first. Astra R12 exact packet support and zero-order obstruction supersede higher Taylor effort. Refined translated interval/record count O(X^.91292) (ordinary proof, integer certificate rerun, external audit pending); tree exponent .934536 not .91337. New record localization, replay obstruction, Furstenberg bounded-gap rational center extraction, effective near-leading variant and scale cover. All P0–P3 remain open.
