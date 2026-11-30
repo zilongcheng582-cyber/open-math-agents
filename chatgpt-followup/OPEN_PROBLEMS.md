@@ -25,3 +25,7 @@ See ROUND15_HANDOFF and ROUND14_COORDINATOR_SYNTHESIS. P0–P3 unchanged. Primar
 
 ## Round 15 factor-concentration branch
 See ROUND15_FACTOR_CONCENTRATION. Full terminal factors produce low normalized height but linearly growing degree. On n=1 mod4 with v3(F'(10))=0, F irreducible and has embeddings near 10 in Q2,Q3; norm budget is exact. Need an additional relation using every digit nonzero that creates strict norm slack (not a restatement of F(10)=12^n). The same structural conclusions hold for actual powers containing zeros (n=33). No P0–P3 advance; do not infer H1 class exclusion from factor concentration.
+
+
+## Round 16 priority
+Use ROUND16_RECORD_PREDECESSOR. Focus on true global predecessor estimates on fixed deficit strata (REC-FIXED or REC-BACKWARD). Modified orbit countermodel preserves entire record history, recurrence and exact 2/3/5 valuations but violates C=1 and true length; any proof must use additional full-terminal/height information. P0–P3 unchanged.

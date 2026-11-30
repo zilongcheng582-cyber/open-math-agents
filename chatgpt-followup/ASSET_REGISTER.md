@@ -83,3 +83,11 @@ No edge from COMP, BUFFER, entropy or rank alone to TERM.
 | POLY-CARRY | O(log n) degree complement after selecting 2/3 carriers | ordinary proof, audit pending | exact full valuation, no independent-count assumption |
 | POLY-H1 | 390/403 classes s2<=3, degree >half for n>=100 | exact small certificate executed / ordinary proof | structural restriction only, no class excluded |
 | POLY-ODD | n=1 mod4 and s3=0 implies irreducible; s3=1 dichotomy | ordinary proof, audit pending | n=33 with zero shows no digit exclusion alone |
+
+
+## Round 16 additions
+| ID | Asset | State | Use |
+|---|---|---|---|
+| REC-FIXED | fixed-deficit limsup excess criterion | ordinary implication, premise OPEN | onset may depend on fixed deficit, tree count sufficient |
+| REC-BACKWARD | predecessor gap/deficit drift propagation criterion | ordinary implication, premises OPEN | true global predecessors, no count exponent optimization |
+| REC-MULTIPLIER | exact whole-history and full 2/3 valuation obstruction with variable multiplier | ordinary construction and exact small certificate | requires true size and absence of extra prime factors; not a counterexample to original orbit |

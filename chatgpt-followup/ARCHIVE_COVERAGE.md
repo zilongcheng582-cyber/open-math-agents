@@ -15,3 +15,7 @@ Added ROUND14_EXTERNAL_SUMMARY (source-derived synthesis, not raw report), ROUND
 
 ## Round 15 coordinator
 ROUND15_FACTOR_CONCENTRATION.md and verify_round15_factor.js record independent ordinary derivations and a small integer certificate (same JS function executed in coordinator tool). No new raw external transcript or large scan. R14 original local files remain unavailable. Baseline 3435545d272168ff9630ea403cc614a206c3aca9.
+
+
+## Round 16 coordinator
+ROUND16_RECORD_PREDECESSOR.md and verify_round16_record.js/.log record ordinary proofs and an exact small certificate. No raw external report file obtained; user supplied stage summary. No large scan. Baseline afb0815666b83440efa3b73ccd5a3558967e5cbc.

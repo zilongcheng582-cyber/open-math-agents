@@ -27,3 +27,7 @@ Read [ROUND15_HANDOFF.md](ROUND15_HANDOFF.md), [ROUND14_COORDINATOR_SYNTHESIS.md
 
 ## Round 15 / polynomial-factor inverse attack
 Read [ROUND15_FACTOR_CONCENTRATION.md](ROUND15_FACTOR_CONCENTRATION.md) and [verify_round15_factor.js](verify_round15_factor.js). Full-terminal prime allocation, low normalized-height/high-degree roots, and 390/403 H1 derivative class certificate. No new H1 exclusion; P0–P3 OPEN. Strong inverse structure also occurs for powers containing zero, so additional digit-specific strict norm slack remains OPEN.
+
+
+## Round 16 / true global record focus
+Read [ROUND16_RECORD_PREDECESSOR.md](ROUND16_RECORD_PREDECESSOR.md). Fixed-deficit asymptotic criterion, backward drift/gap criterion, exact whole-history multiplier obstruction. Only sufficient criteria; P0–P3 OPEN. Use elementary/tree count without pending Fourier audit.
