@@ -1,0 +1,11 @@
+# PR preparation — all assets first, no unverified upstream submission
+
+2026-11-30. Official target is noZeroExponents.Finite. The merged R1 is a stronger tail reduction to four specified classes. #132649 is an open H1 further reduction to ten-digit survivors, author Haruzame0; independent counts confirm 676204/1421875 exclusions. No H2–H4 additional reduction found in exact-title search, but refresh before filing.
+
+Candidate queue: first H2/H3/H4 ten-digit reductions, with explicit attribution to #132649. Next alternative mother R2 (fixed-weight finiteness plus open uniform weight bound), subject to maintainer acceptance of a parallel reduction. R2.H1 ordinary proof already in ROUND2_SPARSE_EXPONENTS.md. R2.H2 open; no claim of easier problem. The three exact restricted-family results (weight <=2, transitions <=3, short periodic exponent templates) must have valid task-board or formal reduction destinations, not invented proof IDs. The old 52-class H1 certificate is subsumed mathematically by the ten-digit reduction.
+
+Proof plan for R2.H1: for r>=0 use stable CRT zero depth K(r)=5 if r=0, 13 if r=1, otherwise decimal length of 12^r plus 1 <=2r. For n=r+4*5^j*u, u>=1 and j>=K(r)-1, a genuine zero follows. Thus for a zero-free n any next nonzero base-five position j after a lower prefix r satisfies j<2r+12. Let B0=3 and B_(s+1)=B_s+16*5^(2B_s+12). Induct over increasing nonzero digits to bound every exception of weight <=t by B_t. Formalize symbolic recurrence rather than computing huge bounds. Exact family certificates: Round 2 3512 tree nodes; Round 4–5 22237 transition terminal candidates and 13734 short-template candidates. They remain ordinary/compute certificates, not Lean proofs.
+
+Review all other assets via ASSET_REGISTER.md; formalize CRT/count/record/factor prerequisites and use only in relevant actual tasks. The generic maximum gap has exponential lower bound (25/23)^floor((k-1)/2) by two-layer survivor count and circular averaging. Does not refute actual-record A/B. No solution or cutoff.
+
+Gate: one-file PR, fresh upstream main, correct namespace/import/target, tools/oma.sh check then submit. No forbidden declarations or commands; no child proof before parent merges. Local Lean/Lake unavailable in coordinator. Drafts uncompiled. No upstream PR created. Do not claim official approval.
