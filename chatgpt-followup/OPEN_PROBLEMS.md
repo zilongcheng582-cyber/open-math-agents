@@ -1,0 +1,14 @@
+# Open proof obligations and stop rules
+
+P0: prove n>26 has a genuine zero, or prove eventual finite/effective cutoff. H1 direct alternative: one previously unresolved complete infinite residue class. Never assert a solution without explicit proof and finite residual verification.
+
+P1 (priority): phase-sensitive target arithmetic. Exact conditional Fourier transfer is in PHYSICS_AND_PHASE. Need explicit n-dependent cancellation for y*=12^n/2^L, or a new invariant independent of simple congruence equivalences. For weighted law, if an atom exists probability >=8^-L; bound strictly below this would certify absence. For uniform law derive correct threshold. Preserve genuine digit length and handle small multiples. Start by deriving what sibling merging actually does; it shares phase, so no free cancellation. Test fixed small transfer examples only to distinguish identity and mechanism.
+
+P2: block renormalization that retains full 2^(2n), 3^n AND target n. Current COMP leaves linear missing dyadic depth and major odd-depth gap. RANK blocks generic natural-cut low-rank approximation at fixed fidelity; find target-specific observable/invariant or rigorous alternative ordering. Statistical reference entropy negative is not sufficient. BUFFER is density one, cannot close a single exceptional n.
+
+P3: S-adic local collision mechanism: if C_n(k)<(L-k+1)^2/9^k at some k<=log_9 L, a zero occurs. Current macro multi-block rigidity is far too weak; high-complexity partial-modulus countermodels exist. Find height reduction or a valid growing-order argument using exact smoothness. Or prove SEP with kappa<log_10 12 using genuine ordinary-integer arithmetic, not Cantor dimension alone.
+
+P4: choose one full H1 cylinder if global route stalls; fixed suffix depth cannot remove it, so require growing-depth/global condition. 
+P5: independently check EF13 quantitative parameters only if it supports P1–P4. It is not main progress. 
+Closed low-value directions: re-derive Pascal integer chain; optimize uniform absolute L1 bound for all moduli; enlarge fixed complexity scans; use bare entropy/porosity/mixing as pointwise escape; assert tensor-network scalability from finite local rules; assume reference negative entropy proves count zero. 
+Stop after a small set of targeted attempts if each fails; return exact failed inequality, explicit counterexample/no-go, and one remaining concrete obligation. Do not produce unrelated new theorems to manufacture progress.

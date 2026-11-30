@@ -1,0 +1,15 @@
+# START HERE — A252482 research handoff
+Last integrated: 2026-11-30; target unchanged. Repository is a research workspace, not a formal proof or accepted upstream reduction.
+
+## Read in this order
+1. START_HERE.md (this file), ASSET_REGISTER.md, OPEN_PROBLEMS.md.
+2. BATCH7_SYNTHESIS.md — two latest external reports, accepted ordinary proofs, scope corrections, pending quantitative theorem.
+3. CROSS_THEORY_SYNTHESIS.md — actual combined derivations, late Report C corrections, new buffered pattern theorem and smooth-integer extension.
+4. PHYSICS_AND_PHASE.md — exact signed Fourier operator, physics interpretation and rigorous compression/absolute-value barriers.
+5. ANTIGRAVITY_PROMPT.md — the bounded, target-driven investigation to execute. 
+6. BATCH6_VERIFIED_SYNTHESIS.md, ROUND4_5_VERIFIED_SYNTHESIS.md, ROUND3_VERIFIED_SYNTHESIS.md and earlier files when a dependency is needed. RESEARCH.md is the historical chronology; do not read every prompt as current instructions.
+Historical files stay in place so old links and proofs remain traceable. No destructive rename. 
+## Target and current status
+A252482: for every integer n>26, decimal 12^n has a genuine zero. Known S={0,1,2,3,5,6,8,10,14,20,26}. Official target https://lefttosolve.com/p/oeis-a252482.R1.H1 (91 mod-500 classes); prior local candidate 52 of 455 mod-2500 lifts excluded, 403 remaining. Historical finite exact scan through 10^7. No official acceptance of local candidate asserted. No new full class, global finite proof or uniform cutoff in Batch 6–7 or cross synthesis. Candidate E(X)=O(X^0.91337) remains candidate, not a theorem used without its prerequisites. 
+## Safety against research drift
+Accept exact algebra and proofs with explicit dependencies as working lemmas. Pending claims must remain conditional. No claim of academic novelty until proper literature audit. No routine full scans, automatic theorem proliferation, upstream PR, lease, Lean, or paper authoring during this handoff. Prioritize actual proof or honest obstruction. 

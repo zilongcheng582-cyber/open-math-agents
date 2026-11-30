@@ -1,0 +1,44 @@
+# Asset register and dependency graph
+
+Labels: ACCEPTED = ordinary proof checked, not formalized or peer-reviewed; COMPUTATIONAL = finite certificate only; CANDIDATE = partial proof or dependency not fully audited; TARGET = unproved; HISTORICAL = previous report not freshly reproduced.
+
+| ID | Asset | State | Source / dependency | Use |
+|---|---|---|---|---|
+| CRT | ord_(5^k)12=4*5^(k-1); stable suffix | ACCEPTED | RESEARCH, ROUND2 | exact tree, all later CRT |
+| H1 | 52/455 candidate lift exclusions; 403 remaining, finite through 10^7 | HISTORICAL/COMPUTATIONAL | RESEARCH, results.json, verify.py, existing reduction | official target bookkeeping |
+| COUNT | E(X) candidate exponent .91337, uniform count bounds | CANDIDATE | ROUND1_SUPPLEMENT | analytic counts; not finiteness |
+| TREE | survivor Cantor distance, infinite branches | ACCEPTED; dimension interval depends on COUNT uniform bounds | ROUND3 | SEP target, no fixed-depth elimination |
+| SPARSE | bounded w5 finiteness, w5<=2 exact | ACCEPTED/COMPUTATIONAL | ROUND2_SPARSE_EXPONENTS | structured exponent families |
+| TRANS | C5<=3 and bounded period templates | ACCEPTED/COMPUTATIONAL | ROUND4_5 | 22237 and 13734 certificates |
+| CENTERS | stable rational centers, height barrier >=2 | ACCEPTED | ROUND4_5 | bounded families, not all rational centers |
+| PASCAL | moments/carry chain and split Vandermonde | ACCEPTED identity | ROUND4_5 | equivalent divisibility, not extra contradiction |
+| MOD | arbitrary consecutive free digits, log Q~h/log h | ACCEPTED | BATCH6 | completion, not exclusion |
+| ENERGY | exact fourth moment, 3-power complete-period product | ACCEPTED | BATCH6 | special Fourier structures |
+| RIGID | smooth N macroscopic repeats o(log N) | ACCEPTED ineffective | BATCH6 | fixed-dimensional S-adic |
+| RC | rational centers superlinear factor complexity | ACCEPTED ineffective | BATCH6 | not zero certificate |
+| LANG | no infinite CFL in linear dyadic zero-free words | ACCEPTED | BATCH6 | expressive no-go |
+| DUAL | signed complement, double-missing dimension log_5 4 | ACCEPTED corrected | CROSS_THEORY section 5, CRT | paired exclusion only |
+| PERIOD | effective dual-end bounds, finite P_n(l)>=l+1 | ACCEPTED proof outline; exact Matveev convention check before formal use | BATCH7 A1,A2 | macroscopic/effective |
+| QRC | limsup logarithmic enhancement eta<1/4 | CANDIDATE | BATCH7 A3 | verify quantitative EF parameters |
+| RES | general mod uniform + weighted L1 resonance | ACCEPTED | BATCH7 A4, CROSS_THEORY 4 | close uniform L1 optimization |
+| DYAD | D_L onto 2^(L+2) | ACCEPTED | BATCH7 A5 | lower completion boundary |
+| MULTI | multi-block smooth rigidity | ACCEPTED ineffective | BATCH7 B1, CROSS_THEORY 3, RIGID | macro relations |
+| WEIGHT | dyadic weighted tree exact marginal and mixed q | ACCEPTED | BATCH7 B2 | O(log L) additional depth |
+| COMP | high-complexity compatible words at mixed valuations | ACCEPTED | BATCH7 B3, CROSS_THEORY 2 | no-go for partial arithmetic |
+| BUFFER | conditional pattern escape, density-one all t words | ACCEPTED | CROSS_THEORY 1, CRT | new positive, not uniform |
+| PHASE | exact complex conditional transfer | ACCEPTED identity | PHYSICS_AND_PHASE, WEIGHT | target amplitude still unknown |
+| RANK | exponential exact and approximate Schmidt rank | ACCEPTED | PHYSICS_AND_PHASE, CRT, WEIGHT | generic natural-cut compression barrier |
+| SEP | T(n)<=kappa n+O(1), kappa<log_10 12 | TARGET | ROUND3 | sufficient finite cutoff |
+| COLL | collision energy <J^2/9^k | TARGET | BATCH7 B4 | sufficient for zero |
+| TERM | actual integer 12^n not in D_L | TARGET | all assets | main problem |
+
+Bridge dependency graph (plain-text):
+ CRT -> TREE, DUAL, BUFFER, RANK
+ MOD + WEIGHT + MULTI sparse valuation -> COMP (near-full dyadic/deep odd, many words)
+ RIGID + MULTI -> general smooth multi-block theorem
+ MOD + RES + WEIGHT -> uniform L1 ceiling
+ WEIGHT + CRT -> PHASE, RANK
+ PHASE + full terminal arithmetic -> [missing target-specific estimate] -> TERM
+ MULTI + collision energy -> [missing log-scale bridge] -> TERM
+ TREE + ordinary integer arithmetic -> [missing SEP] -> TERM
+No edge from COMP, BUFFER, entropy or rank alone to TERM.
