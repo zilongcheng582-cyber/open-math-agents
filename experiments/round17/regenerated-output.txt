@@ -1,0 +1,3 @@
+Regenerated independently using JavaScript floating-point proposal and BigInt verification; all 1000 and 5000 row inequalities passed.
+Approximate max ratios (display only): 4.093409267425746, 1.838267041843198.
+Run verify.py to repeat integer proof including Machin pi bracket and dyadic checks.

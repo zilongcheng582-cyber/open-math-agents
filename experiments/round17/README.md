@@ -1,0 +1,2 @@
+# Round 17 exact finite certificates
+Run python verify.py. The two JSON files are weight proposals regenerated from the same floating-point iteration used in Round 17, then checked by exact integer inequalities. The proof uses the integer verification, not the floating iteration. Original local archive SHA256 2de98130712e414eede7e17c9b7b3e5f3467aa32698d9d16f6a023ad94dfaa5f, original output recorded separately. See LATEST.md for the analytic proof scope; a finite operator certificate is not proof of the entire conjecture or of all steps of the Fourier argument.

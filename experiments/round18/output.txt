@@ -1,0 +1,4 @@
+Exact n>=600: 3-full normalized split requires n/2 < k < 3n/4
+Rational-log margin lower bounds: 37.35004883158373 3.1280107985927907
+Matveev coefficient < 10^13; use K=10^14 log(e*n)
+Block identities and non-cancellation sample checks PASS
