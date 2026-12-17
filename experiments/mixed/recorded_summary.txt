@@ -1,0 +1,5 @@
+Historical run summaries (not a new run):
+ordinary W=4 H=320: nodes by weight [4,92,3416,123548,4444992], sum=4572052, maxK=217, unresolved=0
+balanced W=4 H=240: nodes by weight [4,92,3368,120000,4329036], sum=4452500, maxK=206, unresolved=0
+changes W=4 H=240: nodes by change [4,92,3184,114368,839735], sum=957383, maxK=184, unresolved=0
+All small exact survivors in each class: [0,1,2,3,5,6,8,10,14,20,26].

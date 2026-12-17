@@ -1,0 +1,30 @@
+0 1 2 3 5 6 8 10 14 20 26  (exact powers 0..199)
+Range [200,25000149] checked=24999950 no-zero 216-digit suffixes=0
+Range [25000150,50000099] checked=24999950 no-zero 216-digit suffixes=0
+Range [50000100,75000049] checked=24999950 no-zero 216-digit suffixes=0
+Range [75000050,100000000] checked=24999951 no-zero 216-digit suffixes=0
+Total checked=99999801
+9 digits: 42988776
+18 digits: 16657706
+27 digits: 6453069
+36 digits: 2498673
+45 digits: 967658
+54 digits: 375052
+63 digits: 145294
+72 digits: 56387
+81 digits: 21860
+90 digits: 8568
+99 digits: 3337
+108 digits: 1318
+117 digits: 494
+126 digits: 197
+135 digits: 67
+144 digits: 23
+153 digits: 6
+162 digits: 3
+171 digits: 0
+180 digits: 0
+189 digits: 0
+198 digits: 0
+207 digits: 0
+216 digits: 0

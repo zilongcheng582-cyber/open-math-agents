@@ -1,0 +1,6 @@
+SPARSE PREFIX: {0: 4, 1: 92, 2: 3416}, maxK=111, PASS
+W4: all 109 periods matched across Python, GMP and hybrid GMP; nodes=2002941, maxK=206, unresolved=0
+W5: h=2..109 nodes=15503592, roots h=1 [(6514417, 227, 0), (19239878, 230, 0), (3796410, 217, 0), (4277503, 214, 0)]; total=49331800, maxK=268, unresolved=0
+All h>=110 excluded by the sparse prefix lemma for n>=111.
+Actual full integer checks n=0..267: [0, 1, 2, 3, 5, 6, 8, 10, 14, 20, 26]
+PASS all coverage and log consistency checks (not a Lean proof).

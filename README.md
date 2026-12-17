@@ -1,14 +1,17 @@
 # OEIS A252482 research workspace
-Updated 2026-12-16 (Round 18). Main target: prove that the set Z={n>=0: 12^n has no decimal zero} is finite. No complete proof or global cutoff is known.
+Updated 2026-12-17 (Rounds 19–20 and Beal-style classifications). Main target: prove that the set Z={n>=0: 12^n has no decimal zero} is finite. **No complete proof or global cutoff is known.**
 
 ## Start here
-- [FOUNDATION.md](FOUNDATION.md) — consolidated mathematical foundation, dependency graph, verification status and prior-art pointers.
-- [LATEST.md](LATEST.md) — current Round 17/18 work, detailed proofs, limitations and next obligation.
-- [experiments/round17](experiments/round17) — interval-count finite certificates and verifier.
-- [experiments/round18](experiments/round18) — exact logarithm bounds, digit identities and output.
-- [archive/rounds-01-16](archive/rounds-01-16) — complete original research tree, preserved without rewriting its contents. Original snapshot: f7129e0e3c91e3b3de6a645bcf351003efd0bf65.
+- [FOUNDATION.md](FOUNDATION.md) — consolidated foundation, dependencies and verification status.
+- [LATEST.md](LATEST.md) — current handoff and stopping criterion.
+- [research/ROUND19_20_SYNTHESIS.md](research/ROUND19_20_SYNTHESIS.md) — compact synthesis and precise reliability ledger.
+- [research/WINDOW_TRANSFER.md](research/WINDOW_TRANSFER.md) — Family 385 source components, marker calculation, Ridout dependency and gap.
+- [experiments/beal-lag](experiments/beal-lag) — arbitrary-lag finite covering algorithm and log summary.
+- [experiments/mixed](experiments/mixed) — historical weight-4 reference and records.
+- [experiments/scan](experiments/scan) — finite scan record.
+- [experiments/round17](experiments/round17), [experiments/round18](experiments/round18) — preserved exact finite certificates.
+- [archive/rounds-17-18](archive/rounds-17-18) — previous latest, preserved verbatim.
+- [archive/rounds-01-16](archive/rounds-01-16) — original tree, unmodified; snapshot f7129e0e3c91e3b3de6a645bcf351003efd0bf65.
 
 ## Scope
-This is the personal research branch, NOT upstream main. No PR is created by this update. R1 #92855 and R1.H1.R1 #132649 were merged upstream; #158203, #158385, #158683, #158859 and #177809 were closed without merge as last checked 2026-12-16. Mathematical proofs are distinguished from finite numerical checks, conditional results, and Lean kernel validation. No novelty claim until literature review. No sorry, additional axiom, or native_decide for a future submission.
-
-Current target: pointwise effective cutoff via height/arithmetical structure, not incremental fixed-suffix enumeration.
+Personal research branch only. No upstream edits or PR. Mathematical proofs, previous run logs, reported external results and Lean kernel validation are distinguished. No claim of novelty or solved status. Previous PR history preserved in archive.
